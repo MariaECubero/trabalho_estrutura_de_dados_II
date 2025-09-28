@@ -29,6 +29,3 @@ O sistema permite o **cadastro e consulta de alunos de uma faculdade**, armazena
 - **JavaScript** → lógica de cadastro, ordenação e relatórios.  
 
 ---
-
-## 📂 Estrutura de Arquivos  
-
